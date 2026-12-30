@@ -24,7 +24,14 @@ The diagram shows the controllers, services, repositories, and entities involved
 
 [Open the interactive diagram](docs/diagramas/capstone-3-backend-uml.html)
 
-## AI assistance
+## Future Implementation
+- Order history
+- Inventory management
+- Payment integration
+- Reviews and rating
+- Whishlist
+
+## AI assistance 
 
 - OpenAI image editing enhanced the readability of the existing database schema image.
 
